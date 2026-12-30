@@ -8,7 +8,7 @@ In each tick all n persistent spin halves independently undergo
  \mathcal D_p(X)=(1-p)X+p\,\mathrm{Tr}(X) I/2.
 ```
 
-After the noise the device may replace b designated spins with the product $\tau_u^{\otimes b}$, where $\tau_u=(I+\eta\,u\cdot\sigma)/2$, $0\le\eta\le1$. The unit vector u is common to that batch and may change arbitrarily each tick. The schedule of directions is hidden and fixed independently of the data. The guarantee is uniform over schedules. The device can ignore unwanted replacements by choosing where to put them.
+After the noise the device may replace b designated spins with the product $\tau_u^{\otimes b}$, where $\tau_u=(I+\eta u\cdot\sigma)/2$, $0\le\eta\le1$. The unit vector u is common to that batch and may change arbitrarily each tick. The schedule of directions is hidden and fixed independently of the data. The guarantee is uniform over schedules. The device can ignore unwanted replacements by choosing where to put them.
 
 Ideal global unitaries in the gaps are free. One may also use unital channels on the same register. No clean ancillas, measurements with retained free records, feedback from a noiseless controller or other entropy sinks are supplied during storage. Schedules and controls are fixed in advance. Encoding may start with n clean positions including the unknown payload. The final decoder is unrestricted. Count the whole noisy bank. The figure of merit is half the diamond distance from identity on k logical qubits, including correlations with any reference.
 

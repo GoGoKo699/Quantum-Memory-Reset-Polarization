@@ -4,7 +4,7 @@ Use the [reset model](model.md). All constants below are absolute. Entropies are
 
 ## How much entropy can a batch remove?
 
-For a converse, draw each direction independently and uniformly. Any protocol good for all fixed schedules is good for the averaged channel. Each fresh batch now has density $\omega_b=\int\tau_u^{\otimes b}\,du$ with Haar probability measure. Write its deficit as $a_b=b-S(\omega_b)$. Convexity of relative entropy gives
+For a converse, draw each direction independently and uniformly. Any protocol good for all fixed schedules is good for the averaged channel. Each fresh batch now has density $\omega_b=\int\tau_u^{\otimes b} du$ with Haar probability measure. Write its deficit as $a_b=b-S(\omega_b)$. Convexity of relative entropy gives
 
 ```math
  a_b\le b\left[1-h_2((1+\eta)/2)\right]\le C b\eta^2 .
