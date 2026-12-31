@@ -8,6 +8,10 @@ Two spins share a direction even if nobody knows it. Their singlet probability d
 
 The memory must fit a bank of b/p spins. The construction uses ideal global controls and sufficiently weak depolarization. Its lifetime is exponential in the effective width in units of one bank cycle. The converse bounds width and includes the cold-start term.
 
+## [The gate cost of weak reset pairs](science/weak-pair-gates.md)
+
+Storing order √B qubits for B² ticks with one weak pair per tick requires at least order B² T or inverse T gates, even with an unrestricted decoder. The [joint analysis](science/weak-pair-gates.md) connects this model with [Measurement-Free-Memory-Cost](https://github.com/GoGoKo699/Measurement-Free-Memory-Cost).
+
 ## Read and check
 
 Start with [the physical model and theorem](science/model.md) or go directly to [the proof](science/result.md). The [source comparison](references/README.md) identifies the inherited tools. For a guided route, use [the learning bridge](learning/BRIDGE.md) and [30 milestones](learning/MILESTONES.md).
