@@ -73,3 +73,7 @@ Follow [the proof](../science/result.md) in the order below. Use [the finite che
 **M30 · Which regime matches the converse?** Compare the initial transient, unknown-axis width and calibrated-axis benchmark under the same storage budget.
 
 [Return to the question](../README.md)
+
+## Applying the final milestone to [the gate cost of weak reset pairs](../science/weak-pair-gates.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 5](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf) (Cambridge, 2018) for entropy, relative entropy and the cost of compressing a distribution. Average the hidden axis and compare the pair’s entropy deficit with the deficit lost at each noise layer. Compare your calculation with the [finite check](../verification/check_weak_pair_gates.py).
